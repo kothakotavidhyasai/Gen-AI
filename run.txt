@@ -1,0 +1,2 @@
+Go to venv first - (Set-ExecutionPolicy -Scope Process - ' ExecutionPolicy RemoteSigned) ; (& c:\Users\USER\Downloads\Multi-PDFs_ChatApp_AI-Agent-main1\.venv\Scripts\Activate.ps1) '
+run file - ' python -m streamlit run chatapp.py '
