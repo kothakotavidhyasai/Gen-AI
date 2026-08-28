@@ -87,7 +87,7 @@ def get_conversational_chain():
 
     Answer:
     """
-    model = ChatGoogleGenerativeAI(model="gemini-3.7-flash", temperature=0.3)
+    model = ChatGoogleGenerativeAI(model="gemini-3.6-flash", temperature=0.3)
     prompt = PromptTemplate(template=prompt_template, input_variables=["context", "question"])
     
     # Modern LCEL approach (Replaces load_qa_chain)
